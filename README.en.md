@@ -4,7 +4,9 @@
 
 **South China University of Technology** · [中文主页](https://github.com/Astor0711)
 
-I’m a master’s student in Probability and Mathematical Statistics, expecting to graduate in 2028. I work with Python, MATLAB, and C++. Outside my research, I build desktop tools and explore how game mechanics can tell a story.
+I’m in the transition between undergraduate and graduate study under the Strong Foundation Program. I’m completing my bachelor’s degree in mathematics (Class of 2027) and plan to earn my master’s in Probability and Mathematical Statistics in 2029.
+
+I work with Python, MATLAB, and C++. Outside my research, I build desktop tools and explore how game mechanics can tell a story.
 
 ## Selected projects
 
